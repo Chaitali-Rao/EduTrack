@@ -1,0 +1,64 @@
+/* ---------- GLOBAL ---------- */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* ---------- LOGIN PAGE ---------- */
+.login-body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f2f6ff;
+}
+
+.login-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-box {
+    width: 350px;
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+}
+
+/* ---------- DASHBOARD PAGE ---------- */
+.dash-body {
+    background: #f7f7f7;
+}
+
+.navbar.dash-nav {
+    padding: 15px;
+    background: #0d6efd;
+    color: white;
+}
+
+.container {
+    margin-top: 30px;
+}
+
+.dash-card {
+    border-radius: 10px;
+    padding: 20px;
+    margin: auto;
+    max-width: 500px;
+    background: #fff;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+/* Buttons */
+.btn {
+    margin: 6px auto;
+}
+
+/* Typography */
+h2, h3, h4 {
+    font-weight: 600;
+}
